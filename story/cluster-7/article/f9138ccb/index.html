@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The unexpected and surprising details in the 958-page Man City document — BBC News — Newshash</title>
+  
+<meta name="description" content="The independent commission&#39;s report into Manchester City&#39;s financial breaches stretched over 958 pages - and hidden within it are some startling details.">
+<link rel="canonical" href="https://newshash.com/story/cluster-7/article/f9138ccb/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="The unexpected and surprising details in the 958-page Man City document">
+<meta property="og:description" content="The independent commission&#39;s report into Manchester City&#39;s financial breaches stretched over 958 pages - and hidden within it are some startling details.">
+<meta property="og:url" content="https://newshash.com/story/cluster-7/article/f9138ccb/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The unexpected and surprising details in the 958-page Man City document">
+<meta name="twitter:description" content="The independent commission&#39;s report into Manchester City&#39;s financial breaches stretched over 958 pages - and hidden within it are some startling details.">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-08</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="active">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <a href="/2026-11-28/"
+         class="">
+        2026-11-28
+      </a>
+      
+      <a href="/2026-11-27/"
+         class="">
+        2026-11-27
+      </a>
+      
+      <a href="/2026-11-26/"
+         class="">
+        2026-11-26
+      </a>
+      
+      <a href="/2026-11-25/"
+         class="">
+        2026-11-25
+      </a>
+      
+      <a href="/2026-11-24/"
+         class="">
+        2026-11-24
+      </a>
+      
+      <a href="/2026-11-23/"
+         class="">
+        2026-11-23
+      </a>
+      
+      <a href="/2026-11-22/"
+         class="">
+        2026-11-22
+      </a>
+      
+      <a href="/2026-11-21/"
+         class="">
+        2026-11-21
+      </a>
+      
+      <a href="/2026-11-20/"
+         class="">
+        2026-11-20
+      </a>
+      
+      <a href="/2026-11-19/"
+         class="">
+        2026-11-19
+      </a>
+      
+      <a href="/2026-11-18/"
+         class="">
+        2026-11-18
+      </a>
+      
+      <a href="/2026-11-17/"
+         class="">
+        2026-11-17
+      </a>
+      
+      <a href="/2026-11-16/"
+         class="">
+        2026-11-16
+      </a>
+      
+      <a href="/2026-11-15/"
+         class="">
+        2026-11-15
+      </a>
+      
+      <a href="/2026-11-14/"
+         class="">
+        2026-11-14
+      </a>
+      
+      <a href="/2026-11-13/"
+         class="">
+        2026-11-13
+      </a>
+      
+      <a href="/2026-11-12/"
+         class="">
+        2026-11-12
+      </a>
+      
+      <a href="/2026-11-11/"
+         class="">
+        2026-11-11
+      </a>
+      
+      <a href="/2026-11-10/"
+         class="">
+        2026-11-10
+      </a>
+      
+      <a href="/2026-11-09/"
+         class="">
+        2026-11-09
+      </a>
+      
+      <a href="/2026-11-08/"
+         class="">
+        2026-11-08
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+
+
+<a class="back-link" href="/story/cluster-7/">← Manchester City found guilty of financial breaches; full 958-page report reveals details; appeal expected</a>
+
+<div class="article-outlet lean-centre-left">
+  <span class="outlet-name">BBC News</span>
+  <span class="lean-badge lean-centre-left">centre-left</span>
+</div>
+
+<h1 class="article-headline">The unexpected and surprising details in the 958-page Man City document</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>The unexpected and surprising details in the 958-page Man City document
+- Published
+The independent commission&#39;s report into Manchester City&#39;s financial breaches stretched over 958 pages - and hidden within it are some startling details.
+It was the conduct of the club&#39;s key officials, such as chairman Khaldoon Al Mubarak, CEO Ferran Soriano and director Simon Pearce, which made the headlines.
+But underneath that there is a story of unreliable expert witnesses, court injunctions taken out by a sponsor, and emails lost or destroyed.
+Andrew Walsh, who had a crucial role in defending the fair market value of City&#39;s sponsorship deals, fell &#34;short of the standards to be expected of an independent expert&#34;.
+Added to that is a battle between the Premier League and Manchester City over each other&#39;s conduct - with league officials criticised for messages sent as the case progressed.
+BBC Sport looks at some of the more surprising aspects of the independent commission&#39;s findings.
+City&#39;s expert on fair market value discredited
+As part of the investigation, the independent commission considered two tests.
+Firstly, around the disguised funding scheme which saw the club top up its sponsorship income.
+The second test was about the fair market value of these deals.
+So, if there was no disguised funding scheme using &#39;sham&#39; contracts, then the club could still be guilty on the second test.
+Both the Premier League and City were invited to provide an expert witness to independently value the sponsorship deals.
+The independent commission found City expert Walsh&#39;s evidence unreliable and it was damning about his level of expertise.
+In cross-examination it became apparent that Walsh &#34;was not equipped to carry out a valuation&#34; using the appropriate methodology.
+Walsh was not clear about the &#34;origins of certain data that had been used&#34; or &#34;the sources and materials&#34;.
+Throughout his evidence, Walsh was found to be &#34;internally inconsistent&#34; or &#34;frankly indefensible&#34;.
+The fact that &#34;he fell so far short of the standards to be expected of an independent expert significantly undermined the reliability of his written and oral evidence&#34;.
+Instead, the commission found Andrew Wynn, the Premier League&#39;s expert witness, to be believable.
+One deal provides an example of how far apart the two experts were.
+The Etihad sponsorship, which included front of shirt and stadium naming rights, in 2017-18 was recorded in the accounts as £96.2m. Wynn said its true value was between £38.1m and £55.9m, Walsh said between £90.3m and £181.7m.
+There were errors in &#34;Walsh&#39;s assessment of market value of other tangible rights&#34;.
+For instance, he assigned the value of 10 unsigned personalised shirts at £579 per shirt - six times their true value.
+The commission found:
+- That figure had been given to him by the Club 
+- He had used it without testing that figure 
+- Had he done so he would have found that the price of a personalised shirt on the club&#39;s website at the time was £96. 
+Several pages critique the actions of Walsh, the founder and CEO of Platformation, a company providing consultancy services for brands and rights holders in sports and entertainment and expertise in market research and media analytics.
+Messages sent by Premier League executives
+The independent commission did find &#34;a small number of messages sent by senior employees&#34; of the Premier League which were &#34;inappropriate and should not have been made&#34;.
+This included:
+- Jay Lai, then the Premier League financial controller, expressing the view in December 2019 that the club had been guilty of &#39;cheating&#39; financial fair play regulations for a number of years 
+- Ross Christie, a Premier League executive, expressing criticisms of how the club was behaving in response to the investigation in February 2020 
+- In July 2020, Christie expressed views about the Court of Arbitration for Sport decision. There was a similar message from chief executive Richard Masters in February 2020 when Uefa had banned City from the Champions League 
+- A message from Premier League board member Dharmash Mistry on the day the charges were laid against the club. This was sent to non-Premier League personnel which included &#34;Hard hat &amp; armour on ! Received very well by clubs. I spoke to 3 CEOs today who duffed [sic] the cap&#34; 
+The Premier League executives were not found to have acted inappropriately, however.
+The independent commission deemed that, judging the evidence as a whole, they were &#34;not in our view demonstrative or symptomatic&#34; of &#34;improper influences&#34; or &#34;acting with any improper motive&#34;.
+City also claimed that the Premier League&#39;s director of governance, Jamie Herbert, &#34;lacked the objectivity and dispassion that one would expect from a regulator&#34;.
+This, City said, &#34;exhibited features which laid bare the Premier League&#39;s alleged inability to separate its investigative, prosecutorial and adjudicative functions&#34;.
+It found that while Herbert was at times &#34;somewhat defensive&#34; in the face of forceful cross-examination during the hearing, he was at all times &#34;giving his evidence carefully and honestly&#34;.
+The independent commission also considered an email sent by legal counsel Simon Cliff in April 2014, as published by German newspaper Der Spiegel article exposing the Football Leaks information
+Al Mubarak was reported to have said he would &#34;rather spend 30 million on the 50 best lawyers in the world to sue them for the next 10 years than agree a financial penalty&#34;.
+When questioned, Al Mubarak accepted that &#34;he might well have said something to that effect&#34;.
+Pressure from other Premier League clubs
+It came to light that representatives of other Premier League clubs had been in contact with the Premier League during its investigation.
+They had encouraged the Premier League to investigate and, if appropriate, prosecute the club for any perceived breaches of the rules.
+However, the independent commission felt this demonstrated no improper pressure.
+Etihad Airways took out an injunction against City
+The independent commission said very few documents had been obtained from the club&#39;s sponsors.
+And one footnote buried at the bottom of page 28 provides a fascinating insight.
+It showed how the state-owned airline refused the request of the state-owned football club at the state&#39;s court.
+It reads: &#34;At least one sponsor demonstrated hostility to the club&#39;s request for documents. Etihad sought and obtained an injunction against the club in Abu Dhabi prohibiting the use of various categories of document that Etihad had previously provided for use in the CAS proceedings.&#34;
+This relates to the 2020 hearing at the Court of Arbitration for Sport, in which City successfully overturned the two-season Champions League ban handed down by Uefa.
+City&#39;s defence included records of evidence, plus letters provided by senior individuals at Etihad. It was this information which Etihad blocked from being used.
+However, the independent commission ruled that as the evidence and documents were presented before CAS, it was common ground in these proceedings.
+This showed that &#34;Etihad&#39;s financial statements are indeed consistent with the disguised funding scheme&#34;.
+The unreliable accountant
+Ahmad Dahabiyeh, who has 24 entries in the document, is a senior UAE figure and a former executive director of the Abu Dhabi accountability authority.
+He was working for City during part of the period covered by the charges.
+Across seven pages, Dahabiyeh is discredited as a witness and gave evidence which &#34;he knew to be untrue&#34; and that he was &#34;a poor and unreliable witness&#34;.
+This centred around what the club called the &#34;central marketing budget function&#34;, which sponsors would apply to for state funding for deals promoting Abu Dhabi.
+This was found to be &#34;false&#34;, &#34;materially misleading&#34; and &#34;concocted&#34; retrospectively.
+No public record was found proving the &#34;central marketing budget function&#34; ever existed, and Dahabiyeh&#39;s evidence was &#34;wholly unconvincing&#34;.
+It added that his &#34;inability to provide cogent evidence&#34; was &#34;remarkable&#34; and that large parts &#34;were simply made up as he went along&#34;.
+Dahabiyeh was &#34;unable to provide basic details of what such employment had involved&#34; or even &#34;information such as the address at which he had worked&#34;.
+- Who are the Man City officials in &#39;sham&#39; funding &#39;circle of trust&#39;? - Published16 hours ago
+ 
+- Man City spent £420m on players after learning of charges verdict - Published1 day ago
+ 
+City claimed accounts did not have to be &#39;true and fair&#39;
+City were also charged with failing to comply with the Premier League&#39;s Accounts Submission Requirement.
+This is how a club provides its financial information every year.
+City tried to argue that there was no legal or regulatory requirement that the annual accounts must give a true and fair view of its financial position, other than those covered by the Companies Act 2006.
+The club claimed that a director approving the accounts was all that was needed, and not a &#39;true and fair&#39; view.
+The independent commission rejected this, saying anyone viewing the accounts would surely expect to find a &#39;true and fair&#39; view, and not accounts based upon the state of mind of the directors when they approved them.
+Emails lost or destroyed
+A series of entries show how the independent commission was thwarted when it came to securing correspondence between club officials.
+On 10 December, 2018, the Premier League put in place a litigation hold to ensure that no relevant documents were deleted or destroyed by Manchester City.
+The club said it did put in place a litigation hold, but it did not extend it to documents held by Pearce, Al Mubarak and Mohamed Mubarak Al Mazrouei, a former director and within the &#39;circle of trust&#39;.
+As a result, when the Premier League requested the documents, &#34;nil returns were provided for each of them&#34;.
+Pearce said that, prior to 2016, he had used a Blackberry issued by the UAE executive affairs authority (EAA) for club-related business, which was then returned. The EAA retention policy meant all emails were lost.
+After this date, Pearce used personal phones from time to time to send SMS and WhatsApp messages regarding club business. However, his practice was to delete instant messages every four to six weeks so the evidence no longer existed.</p>
+  
+</div>
+
+<a class="read-full" href="https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+  Read full article at BBC News →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/story/cluster-7/">Manchester City found guilty of financial breaches; full 958-page report reveals details; appeal expected</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
