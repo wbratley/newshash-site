@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seven key questions about the UK&#39;s social media ban for under-16s — BBC News — Newshash</title>
+  
+<meta name="description" content="When will the social media ban come in, what&#39;s included, how will age checks work and other questions answered.">
+<link rel="canonical" href="https://newshash.com/2026-12-08/story/cluster-0/article/c60445c8/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="Seven key questions about the UK&#39;s social media ban for under-16s">
+<meta property="og:description" content="When will the social media ban come in, what&#39;s included, how will age checks work and other questions answered.">
+<meta property="og:url" content="https://newshash.com/2026-12-08/story/cluster-0/article/c60445c8/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Seven key questions about the UK&#39;s social media ban for under-16s">
+<meta name="twitter:description" content="When will the social media ban come in, what&#39;s included, how will age checks work and other questions answered.">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-08</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="">
+        2026-12-09
+      </a>
+      
+      <a href="/2026-12-08/"
+         class="active">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <a href="/2026-11-28/"
+         class="">
+        2026-11-28
+      </a>
+      
+      <a href="/2026-11-27/"
+         class="">
+        2026-11-27
+      </a>
+      
+      <a href="/2026-11-26/"
+         class="">
+        2026-11-26
+      </a>
+      
+      <a href="/2026-11-25/"
+         class="">
+        2026-11-25
+      </a>
+      
+      <a href="/2026-11-24/"
+         class="">
+        2026-11-24
+      </a>
+      
+      <a href="/2026-11-23/"
+         class="">
+        2026-11-23
+      </a>
+      
+      <a href="/2026-11-22/"
+         class="">
+        2026-11-22
+      </a>
+      
+      <a href="/2026-11-21/"
+         class="">
+        2026-11-21
+      </a>
+      
+      <a href="/2026-11-20/"
+         class="">
+        2026-11-20
+      </a>
+      
+      <a href="/2026-11-19/"
+         class="">
+        2026-11-19
+      </a>
+      
+      <a href="/2026-11-18/"
+         class="">
+        2026-11-18
+      </a>
+      
+      <a href="/2026-11-17/"
+         class="">
+        2026-11-17
+      </a>
+      
+      <a href="/2026-11-16/"
+         class="">
+        2026-11-16
+      </a>
+      
+      <a href="/2026-11-15/"
+         class="">
+        2026-11-15
+      </a>
+      
+      <a href="/2026-11-14/"
+         class="">
+        2026-11-14
+      </a>
+      
+      <a href="/2026-11-13/"
+         class="">
+        2026-11-13
+      </a>
+      
+      <a href="/2026-11-12/"
+         class="">
+        2026-11-12
+      </a>
+      
+      <a href="/2026-11-11/"
+         class="">
+        2026-11-11
+      </a>
+      
+      <a href="/2026-11-10/"
+         class="">
+        2026-11-10
+      </a>
+      
+      <a href="/2026-11-09/"
+         class="">
+        2026-11-09
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+<div class="archive-banner">
+  <span>Viewing archive: 2026-12-08</span>
+  <a href="/">Back to today</a>
+</div>
+
+
+
+<a class="back-link" href="/2026-12-08/story/cluster-0/">← UK to ban under-16s from social media from May 2026</a>
+
+<div class="article-outlet lean-centre-left">
+  <span class="outlet-name">BBC News</span>
+  <span class="lean-badge lean-centre-left">centre-left</span>
+</div>
+
+<h1 class="article-headline">Seven key questions about the UK&#39;s social media ban for under-16s</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>Seven key questions about the UK&#39;s social media ban for under-16s
+- Published
+The government has announced that its plan to ban under-16s from social media will come into force next May.
+The ban is expected to cover the main social media accounts and some streaming services, although the criteria of exactly what&#39;s covered will first be debated in Parliament.
+It follows growing discontent over the dangers children can be exposed to online, including addictive features such as infinite scrolling. Similar bans have already been introduced in different parts of the world, including in Australia.
+The social media ban marks a huge change for how young people use the internet going forward.
+These are seven key questions answered.
+When will the social media ban come in and what&#39;s included?
+The social media ban for under-16s will come into force on 26 May.
+From that date, covered platforms will check if users are old enough when they try to access their account.
+If it determines a user is under 16, it will block them from using their account.
+The main platforms expected to be included are YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest and Threads.
+A more detailed list will be published by the communications regulator Ofcom in May.
+What has been left out of the ban?
+Platforms that focus primarily on the following are not included in the ban:
+- Messaging and calling friends and family on apps such as WhatsApp 
+- Listening to music, audiobooks and podcasts on apps like Spotify 
+- Learning and accessing educational services on apps including Duolingo 
+- Playing video games 
+- Accessing health services 
+- Shopping online 
+- Maps and journey planning 
+The government has said these platforms are allowed as it doesn&#39;t want to &#34;stop young people learning or accessing useful content online&#34;. More details about a further tranche of rules, which is likely to include age gates for messaging on gaming platforms and the introduction of overnight curfews on social media as a default for 16 and 17-year-olds, will be announced next year.
+How will age verification work?
+Users may need to complete an age check to access the social media platforms that come under the ban, even if they are over 16.
+Companies could use different technologies to establish a person&#39;s age, which may look different on different platforms.
+Some ways in which a person could be asked to prove their age include:
+- Photo ID matching - comparing details on an official document such as a passport or driving licence with a selfie 
+- Bank checks - proving how old you are through a banking app 
+- Digital identity checks - for example, using a digital identity wallet on your phone that securely stores proof of your age 
+- Facial age estimation - technology analyses a picture of the user&#39;s face to determine their age 
+The platform may also take into account how long a user has had their account for.
+What happens when you turn 16?
+Once you turn 16, you will be able to create social media accounts.
+It&#39;s likely you will have to verify your age using one of the methods above.
+If you already had an account before the ban started, you might be able to reactivate this - although that depends on whether the platform has allowed you to save your content and information.
+Later in 2027, new restrictions will come in for 16 and 17-year-olds.
+These are planned to include changing some default settings on your account to try and stop addictive behaviour.
+They could restrict personalised recommendations, stop notifications at night or turn off autoplay of videos.
+It&#39;s likely that those kinds of features will be off by default, but you could switch them back on in your settings.
+What will happen to your social media account, photos or messages?
+Existing accounts won&#39;t necessarily be deleted if you are under 16 when the ban comes in.
+You might be able to save your accounts and then reactivate them once you turn 16.
+This would depend on what each individual service decides to do in the lead-up to the ban.
+The government recommends downloading any important photos, messages or contacts before the ban comes in.
+But in a fact sheet made available for parents and teenagers, it reminds under-16s that &#34;other people&#39;s messages and photos are private too&#34;.
+Will you get into trouble if you use social media under the age of 16?
+It will not be a crime to use social media if you are under 16.
+One of the main reasons for this is so that children who do get around the ban will still feel comfortable enough to speak to an adult if they come across harmful or difficult content online.
+The updated laws are for the social media companies.
+It is up to them to make sure under-16s can&#39;t use them, and for the media regulator Ofcom to enforce the ban.
+The platforms will also have to crack down on people using VPNs (virtual private networks) to get around the ban. VPNs can disguise someone&#39;s location online.
+Companies can be fined up to £18m or 10% of their global revenue if they are found to have broken it by allowing under-16s on their services.
+What do parents and carers need to do before May?
+The government recommends having a conversation with your child about the upcoming ban if they are going to be affected.
+Its tips include asking them which apps or groups matter most to them, what they would like to keep doing and thinking about how they can continue to do it safely.
+It also says to let them know how to ask for help if they do come across something harmful or upsetting online.
+More resources will be released in the build-up to the ban in order to help parents understand it and support their children.
+While it is not a legal requirement to have photo ID, it&#39;s likely that will be one way to prove your age - so parents may want to get their child one before the ban comes in.
+Sign up for our Tech Decoded newsletter to follow the world&#39;s top tech stories and trends. Outside the UK? Sign up here.</p>
+  
+</div>
+
+<a class="read-full" href="https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+  Read full article at BBC News →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/2026-12-08/story/cluster-0/">UK to ban under-16s from social media from May 2026</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
