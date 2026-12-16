@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>‘A constant battle’: the problems with the social care system in England – by those who use it — The Guardian — Newshash</title>
+  
+<meta name="description" content="Service users share their experiences of a seemingly broken system as Louise Casey releases the first part of her reportSocial care in England ‘fundamentally flawed’, Louise Casey’s damning report fin">
+<link rel="canonical" href="https://newshash.com/2026-12-15/story/cluster-0/article/577f22e6/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="‘A constant battle’: the problems with the social care system in England – by those who use it">
+<meta property="og:description" content="Service users share their experiences of a seemingly broken system as Louise Casey releases the first part of her reportSocial care in England ‘fundamentally flawed’, Louise Casey’s damning report fin">
+<meta property="og:url" content="https://newshash.com/2026-12-15/story/cluster-0/article/577f22e6/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="‘A constant battle’: the problems with the social care system in England – by those who use it">
+<meta name="twitter:description" content="Service users share their experiences of a seemingly broken system as Louise Casey releases the first part of her reportSocial care in England ‘fundamentally flawed’, Louise Casey’s damning report fin">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-15</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="">
+        2026-12-16
+      </a>
+      
+      <a href="/2026-12-15/"
+         class="active">
+        2026-12-15
+      </a>
+      
+      <a href="/2026-12-14/"
+         class="">
+        2026-12-14
+      </a>
+      
+      <a href="/2026-12-13/"
+         class="">
+        2026-12-13
+      </a>
+      
+      <a href="/2026-12-12/"
+         class="">
+        2026-12-12
+      </a>
+      
+      <a href="/2026-12-11/"
+         class="">
+        2026-12-11
+      </a>
+      
+      <a href="/2026-12-10/"
+         class="">
+        2026-12-10
+      </a>
+      
+      <a href="/2026-12-09/"
+         class="">
+        2026-12-09
+      </a>
+      
+      <a href="/2026-12-08/"
+         class="">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <a href="/2026-11-28/"
+         class="">
+        2026-11-28
+      </a>
+      
+      <a href="/2026-11-27/"
+         class="">
+        2026-11-27
+      </a>
+      
+      <a href="/2026-11-26/"
+         class="">
+        2026-11-26
+      </a>
+      
+      <a href="/2026-11-25/"
+         class="">
+        2026-11-25
+      </a>
+      
+      <a href="/2026-11-24/"
+         class="">
+        2026-11-24
+      </a>
+      
+      <a href="/2026-11-23/"
+         class="">
+        2026-11-23
+      </a>
+      
+      <a href="/2026-11-22/"
+         class="">
+        2026-11-22
+      </a>
+      
+      <a href="/2026-11-21/"
+         class="">
+        2026-11-21
+      </a>
+      
+      <a href="/2026-11-20/"
+         class="">
+        2026-11-20
+      </a>
+      
+      <a href="/2026-11-19/"
+         class="">
+        2026-11-19
+      </a>
+      
+      <a href="/2026-11-18/"
+         class="">
+        2026-11-18
+      </a>
+      
+      <a href="/2026-11-17/"
+         class="">
+        2026-11-17
+      </a>
+      
+      <a href="/2026-11-16/"
+         class="">
+        2026-11-16
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+<div class="archive-banner">
+  <span>Viewing archive: 2026-12-15</span>
+  <a href="/">Back to today</a>
+</div>
+
+
+
+<a class="back-link" href="/2026-12-15/story/cluster-0/">← Casey review finds England&#39;s adult social care system incoherent and failing, interim report says</a>
+
+<div class="article-outlet lean-left">
+  <span class="outlet-name">The Guardian</span>
+  <span class="lean-badge lean-left">left</span>
+</div>
+
+<h1 class="article-headline">‘A constant battle’: the problems with the social care system in England – by those who use it</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>Louise Casey’s interim report on the state of adult social care in England concluded the system was in desperate need of a significant overhaul. Here some of those who got in touch with the Guardian through an online callout share their experiences of the difficulties they have come up against when using the social care system.
+‘A hospital bed became a social care substitute’
+“Stephen could have spent his final years in the place he loved most, surrounded by the familiarity, security and dignity that home provides. Such an approach would not simply have reflected his wishes; it may also have represented a better use of public resources.”
+Patricia, who lives in Cheshire, cared for her late husband after he was diagnosed with Lewy body dementia with Parkinson’s. She says a lack of timely community support, such as long waits for domiciliary care and specialist continence services, led to him having to spend three months in hospital, two of them waiting for a nursing home place.
+“An acute hospital bed became a substitute for the social care that should have existed outside,” she says.
+The retired health worker says the home Stephen ended up in was often understaffed, and the care poor. “The overriding impression was of a service driven by the operational and financial priorities of a large private corporate provider rather than by the needs of highly vulnerable residents.”
+Patricia believes a more flexible funding system would have enabled her husband to undergo care at home instead. “Looking back, I believe Stephen’s journey could have been very different.”
+‘My life has been dictated by care’
+“The NHS is paying more than £180,000 a year for my mum’s package. I know the carers are getting the minimum wage. So where is that money going? I’ve written the care plan, I’m the one that visits the doctors, who has to go to the pharmacy. I still buy all of the food.”
+Marie* first became a carer at 15 when her mother was diagnosed with young onset Parkinson’s. Now in her late 30s, she has given up her personal life and a teaching career to look after her mum: “My life has been dictated by care.”
+Fighting for her mother, who requires 24-hour at-home personal care, has become a second job for Marie on top of her freelance work for charities. In late 2024, the NHS turned her mother down for continuing care funding. Social care then closed her case, leaving her with no formal support.
+Rapid response community nurses were called in by the GP to help but Marie says they told her this was not an “appropriate” referral. “They rang me on a Friday at 4pm using my mum’s phone, to say: ‘We can’t do this. She doesn’t have any food – you need to come back.’
+“I remember standing on a street corner in London while I’m arguing with rapid response. But basically I had to go back [to the Midlands] that night.”
+Marie has now moved back in with her mother in the East Midlands and successfully fought for the £180,000 NHS continuing care package. But she says what is provided is basic, disengaged and unreliable, with a high turnover of private providers and carers. She reckons that without her holding the package together, things would collapse.
+The care system too often lacks compassion, she says, and is focused more on who is paying than the person being cared for. “Everything is, and has been, a constant battle: this threshold is met but not that one; you’re struggling, but not quite struggling enough.”
+‘Scared for my own future’
+“The NHS system involves doctors and clinics passing notes – there’s a paper trail. There’s not the same thing with social care, there’s no one point of contact for support.”
+Lachlan, who lives in Wiltshire, says he took early retirement at 59 to care for his elderly parents when it became “obvious that the local care system could not operate effectively or even at all, at times”.
+Trying to access care funding was complex and protracted, he says. Information and advice was hard to come by and he had to pay privately until a financial package was agreed.
+“The quality of the service was poor largely due to the small amount of time that could be afforded each day – 15 minutes to half an hour for a man who can’t get to the toilet on his own was useless.”
+Lachlan says information was not adequately transferred between social care and the NHS. When his mother was admitted to hospital, doctors were unaware of her dementia diagnosis.
+“I am now incredibly scared for my own future,” he says. “The idea that I might be tossed around the tumble dryer of the system scares me.”
+‘It’s dehumanising and cruel’
+“People don’t talk enough about what pre-retirement age adult care is like and how brutal the financial contributions are – even for those on benefits. It’s dehumanising and cruel.”
+Simon, a former NHS worker in his 50s who retired on medical grounds, had a care package from his London council but ended up cancelling it because he could not afford the monthly fees of more than £400 and was unhappy with the quality of provision.
+“Some carers were excellent, some inappropriate,” he says. “My breakfast carer could arrive at the same time or after my lunch one. There is little slack in a profit-driven system and no incentive for private providers to put clients first. They do the bare minimum.”
+The care system is a “complete mess” and should be replaced by an NHS-style system paid from general taxation, he says. “I’d like to contribute what I can. I won’t pay more than I can afford just to be cared for badly.”
+‘Heartbreaking how poorly she was treated’
+“Good care requires communication, dignity, companionship, and an understanding of the individual. Sadly, I felt these qualities were missing from my mother’s treatment.”
+Ruth, a director of a non-profit society in Canada, and her sister, who lives in Scotland, had to manage their mother’s care in south-west England long distance. She says that stress was exacerbated because, despite paying “exorbitant fees”, they did not trust the quality and safety of the at-home care provided.
+“My mother, who could not get out of bed, was often shut in a darkened room. They wouldn’t let her friends into the house to visit her. She was not bathed properly and her personal care was neglected. It was heartbreaking to see how poorly she was treated,” she says.
+Ruth made five trips to England in a single year, and her sister spent periods working remotely at her mother’s home to keep an eye on her. After her death they lodged a complaint with the Care Quality Commission but it was dismissed.
+“To be fair, some middle managers at the agency appeared to be trying to resolve the problems. However, in my view, staff were poorly supported.”
+‘Over £1,000 a week for substandard care’
+“There was an assumption that, because I’m a nurse, I could pick up the pieces.”
+Celia*, a nursing sister in her 60s in Oxfordshire, feels her long years of NHS service led social care services to provide a lower level of support for her late mother, who had had a stroke.
+The at-home care was often inadequate, at some points “bordering on dangerous”, Celia says. She recalls being inundated with calls from carers wanting advice on dealing with her mother’s complex medical needs. At times she arrived to find her mother unfed, and the front door open.
+She says carers were often poorly trained and blames that on their employers, who she says treated their staff appallingly.
+“Mum owned her own house, and wasn’t eligible for paid care. We were happy to take out loans and help to fund this, but I work long hours and have a family to maintain. It’s sad really, we paid over £1,000 a week for care that was increasingly substandard.”
+* Name has been changed</p>
+  
+</div>
+
+<a class="read-full" href="https://www.theguardian.com/society/2026/dec/15/problem-social-care-england-relatives-share-experiences-louise-casey" target="_blank" rel="noopener">
+  Read full article at The Guardian →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/2026-12-15/story/cluster-0/">Casey review finds England&#39;s adult social care system incoherent and failing, interim report says</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
