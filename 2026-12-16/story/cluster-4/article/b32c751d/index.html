@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How the FCA’s £9bn motor finance compensation scheme unravelled — City AM — Newshash</title>
+  
+<meta name="description" content="The financial regulator shocked markets when it dropped its £9bn motor finance scheme. In this week&amp;#8217;s column, Samuel Norman takes a look at how it all unravelled. In March, a defiant regulator t">
+<link rel="canonical" href="https://newshash.com/2026-12-16/story/cluster-4/article/b32c751d/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="How the FCA’s £9bn motor finance compensation scheme unravelled">
+<meta property="og:description" content="The financial regulator shocked markets when it dropped its £9bn motor finance scheme. In this week&amp;#8217;s column, Samuel Norman takes a look at how it all unravelled. In March, a defiant regulator t">
+<meta property="og:url" content="https://newshash.com/2026-12-16/story/cluster-4/article/b32c751d/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How the FCA’s £9bn motor finance compensation scheme unravelled">
+<meta name="twitter:description" content="The financial regulator shocked markets when it dropped its £9bn motor finance scheme. In this week&amp;#8217;s column, Samuel Norman takes a look at how it all unravelled. In March, a defiant regulator t">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-16</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="">
+        2026-12-17
+      </a>
+      
+      <a href="/2026-12-16/"
+         class="active">
+        2026-12-16
+      </a>
+      
+      <a href="/2026-12-15/"
+         class="">
+        2026-12-15
+      </a>
+      
+      <a href="/2026-12-14/"
+         class="">
+        2026-12-14
+      </a>
+      
+      <a href="/2026-12-13/"
+         class="">
+        2026-12-13
+      </a>
+      
+      <a href="/2026-12-12/"
+         class="">
+        2026-12-12
+      </a>
+      
+      <a href="/2026-12-11/"
+         class="">
+        2026-12-11
+      </a>
+      
+      <a href="/2026-12-10/"
+         class="">
+        2026-12-10
+      </a>
+      
+      <a href="/2026-12-09/"
+         class="">
+        2026-12-09
+      </a>
+      
+      <a href="/2026-12-08/"
+         class="">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <a href="/2026-11-28/"
+         class="">
+        2026-11-28
+      </a>
+      
+      <a href="/2026-11-27/"
+         class="">
+        2026-11-27
+      </a>
+      
+      <a href="/2026-11-26/"
+         class="">
+        2026-11-26
+      </a>
+      
+      <a href="/2026-11-25/"
+         class="">
+        2026-11-25
+      </a>
+      
+      <a href="/2026-11-24/"
+         class="">
+        2026-11-24
+      </a>
+      
+      <a href="/2026-11-23/"
+         class="">
+        2026-11-23
+      </a>
+      
+      <a href="/2026-11-22/"
+         class="">
+        2026-11-22
+      </a>
+      
+      <a href="/2026-11-21/"
+         class="">
+        2026-11-21
+      </a>
+      
+      <a href="/2026-11-20/"
+         class="">
+        2026-11-20
+      </a>
+      
+      <a href="/2026-11-19/"
+         class="">
+        2026-11-19
+      </a>
+      
+      <a href="/2026-11-18/"
+         class="">
+        2026-11-18
+      </a>
+      
+      <a href="/2026-11-17/"
+         class="">
+        2026-11-17
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+<div class="archive-banner">
+  <span>Viewing archive: 2026-12-16</span>
+  <a href="/">Back to today</a>
+</div>
+
+
+
+<a class="back-link" href="/2026-12-16/story/cluster-4/">← FCA abandons £9.1bn motor finance compensation scheme after data errors</a>
+
+<div class="article-outlet lean-centre-right">
+  <span class="outlet-name">City AM</span>
+  <span class="lean-badge lean-centre-right">centre-right</span>
+</div>
+
+<h1 class="article-headline">How the FCA’s £9bn motor finance compensation scheme unravelled</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>The financial regulator shocked markets when it dropped its £9bn motor finance scheme. In this week&amp;#8217;s column, Samuel Norman takes a look at how it all unravelled.
+
+
+
+In March, a defiant regulator told reporters it was time for lenders to “put right the fact they broke the law”.&amp;nbsp;
+
+
+
+Nikhil Rathi, head of the Financial Conduct Authority (FCA), was determined to put to bed a scandal around hidden motor finance commissions that had been dogging the watchdog since January 2024.
+
+
+
+It didn’t take long for lenders and consumer groups to mobilise, drafting plans to tear the scheme apart and setting the stage for another legal battle. Still, a bullish Rathi stood firm, telling MPs in July the regulator would defend its proposals “robustly”.
+
+
+
+Five months later, the FCA has been forced into a screeching U-turn after admitting to multiple errors in the data modelling it used for the scheme.
+
+
+
+“I don&amp;#8217;t think anyone would say this wasn&amp;#8217;t a complete mess,” one source close to the case said.&amp;nbsp;
+
+
+
+Backlash against the regulator erupted almost immediately yesterday as lenders and lawyers slammed what they say has been an opaque and mismanaged process from the start. 
+
+
+
+“The transparency around this whole scheme and how the data and economic models have been built […] has been really challenging,” one industry source said.&amp;nbsp;
+
+
+
+Nikhil Rathi, chief executive officer of the Financial Conduct Authority (FCA) 
+
+
+
+A war of words
+
+
+
+The climbdown brought to a head what had already been a fraught process marked by vitriol and legal battles. Volkswagen Financial Services, Mercedes-Benz Financial Services, and Crédit Agricole Auto Finance had previously prepared a challenge saying the plan unfairly punished lenders, while advocacy group Consumer Voice said it did not go far enough in compensating consumers. A hearing at the Upper Tribunal was set to take place in February 2027.&amp;nbsp;
+
+
+
+In October, the FCA was accused of withholding information after it refused to hand over modelling data for how it calculated the cost of the redress, which sources say sparked a “hugely expensive court hearing”.
+
+
+
+In legal filings seen by City AM, the FCA’s counsel branded calls for further disclosure a “fishing expedition” with lenders “simply hoping something will turn up”.
+
+
+
+Judges would eventually call for the release of the data, and less-than-impressed lenders decided to bring in their own analysis.&amp;nbsp;
+
+
+
+Lenders tapped Mike Walker, who had previously served as the chief economic adviser at the Competition and Markets Authority, to run the numbers. Walker’s former deputy, Kate Collyer, currently serves as the FCA’s chief economist.
+
+
+
+Walker’s report was due 27 November, City AM understands. However, this was derailed when the FCA informed firms days prior it had found an error in its compensation calculations. 
+
+
+
+Faced with a potential unwanted delay to February’s Upper Tribunal, lenders opted for a new deadline of 8 December. Walker didn’t “sleep for a week,” one source said, as he submitted the report “close to midnight” on 7 December.&amp;nbsp;
+
+
+
+Lenders used the report as a key counter to the watchdog’s modelling. One source suggested that when the errors kept coming up, the FCA was beginning to struggle with its grasp of the numbers.
+
+
+
+&amp;#8216;We&amp;#8217;re in the dark&amp;#8217;
+
+
+
+The FCA’s admission of errors yesterday related to the APR reduction rule, City AM understands. The rule is used to calculate compensation by trimming 17 per cent off a borrower’s original interest rate and then estimating and refunding the extra interest they paid due to hidden commissions.
+
+
+
+A person close to the regulator said in the “grand scheme [the errors] were not significant,” but it was “not in the public interest” to see the hearing delayed further.&amp;nbsp;
+
+
+
+The regulator confirmed it would not defend its scheme at February’s hearing after admitting the blunder yesterday, paving the way for a ‘no scheme’ road forward.
+
+
+
+“We are naturally disappointed that we have been unable to implement the scheme we proposed. And we&amp;#8217;re sorry for the data errors,” an FCA spokesperson said.
+
+
+
+They added the regulator was focused on resolving complaints in a “fair and orderly way,” while maintaining a healthy motor finance market.
+
+
+
+One industry source said: &amp;#8220;We&amp;#8217;re in the dark right now…
+
+
+
+“What this has added is a huge amount of complexity, confusion, and concern.&amp;#8221;&amp;nbsp;
+
+
+
+Motor finance lenders in &amp;#8216;difficult&amp;#8217; position
+
+
+
+The FCA had ordered firms to begin preparing for a no scheme scenario as far back as June.&amp;nbsp;&amp;nbsp;
+
+
+
+In a letter seen by City AM, the watchdog wrote to over 100 motor finance lenders warning it was “very concerned” with how prepared the industry was to handle complaints and encouraged the industry to “consider how [firms] will progress in the event there is no scheme”.
+
+
+
+Regardless, lenders were left stumped about what was around the corner after Tuesday’s update.&amp;nbsp;
+
+
+
+“It&amp;#8217;s a real conundrum,” one industry source said, adding it puts “lenders in a very difficult position”.&amp;nbsp;
+
+
+
+They added conversations between the FCA, Treasury and industry were set to take place “imminently to understand” the next steps.
+
+
+
+
+
+
+
+
+
+The regulator has used the scrapped redress scheme as the foundation for bespoke, lender-by-lender payout deals, setting its original compensation caps, plus interest, as the minimum floor for what consumers should receive.
+
+
+
+“To dump the scheme and then say it’s up to the individuals is not the smart play… it&amp;#8217;s very disappointing,” one specialist finance executive said.&amp;nbsp;
+
+
+
+Analysts at RBC forecast the no-scheme path could cost the sector an additional £2.9bn, in provisions, with £1.6bn coming from the banking sector. They forecast some savings could be made by fewer claimants without a scheme. City AM revealed on Tuesday Lloyds was telling investors it plans to stick by its provisions. 
+
+
+
+“It is an odd approach to use a scheme that the FCA has asked to be quashed as a backstop for a new framework, and this decision itself could be subject to legal challenge,” RBC analyst Benjamin Toms said &amp;#8211; perhaps leaving room for one more legal battle for the watchdog.</p>
+  
+</div>
+
+<a class="read-full" href="https://www.cityam.com/how-the-fcas-9bn-motor-finance-compensation-scheme-unravelled/" target="_blank" rel="noopener">
+  Read full article at City AM →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/2026-12-16/story/cluster-4/">FCA abandons £9.1bn motor finance compensation scheme after data errors</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
