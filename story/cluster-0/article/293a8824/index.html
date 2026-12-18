@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds — The Guardian — Newshash</title>
+  
+<meta name="description" content="The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...">
+<link rel="canonical" href="https://newshash.com/story/cluster-0/article/293a8824/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds">
+<meta property="og:description" content="The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...">
+<meta property="og:url" content="https://newshash.com/story/cluster-0/article/293a8824/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds">
+<meta name="twitter:description" content="The prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievable Continue reading...">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-18</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="active">
+        2026-12-18
+      </a>
+      
+      <a href="/2026-12-17/"
+         class="">
+        2026-12-17
+      </a>
+      
+      <a href="/2026-12-16/"
+         class="">
+        2026-12-16
+      </a>
+      
+      <a href="/2026-12-15/"
+         class="">
+        2026-12-15
+      </a>
+      
+      <a href="/2026-12-14/"
+         class="">
+        2026-12-14
+      </a>
+      
+      <a href="/2026-12-13/"
+         class="">
+        2026-12-13
+      </a>
+      
+      <a href="/2026-12-12/"
+         class="">
+        2026-12-12
+      </a>
+      
+      <a href="/2026-12-11/"
+         class="">
+        2026-12-11
+      </a>
+      
+      <a href="/2026-12-10/"
+         class="">
+        2026-12-10
+      </a>
+      
+      <a href="/2026-12-09/"
+         class="">
+        2026-12-09
+      </a>
+      
+      <a href="/2026-12-08/"
+         class="">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <a href="/2026-11-28/"
+         class="">
+        2026-11-28
+      </a>
+      
+      <a href="/2026-11-27/"
+         class="">
+        2026-11-27
+      </a>
+      
+      <a href="/2026-11-26/"
+         class="">
+        2026-11-26
+      </a>
+      
+      <a href="/2026-11-25/"
+         class="">
+        2026-11-25
+      </a>
+      
+      <a href="/2026-11-24/"
+         class="">
+        2026-11-24
+      </a>
+      
+      <a href="/2026-11-23/"
+         class="">
+        2026-11-23
+      </a>
+      
+      <a href="/2026-11-22/"
+         class="">
+        2026-11-22
+      </a>
+      
+      <a href="/2026-11-21/"
+         class="">
+        2026-11-21
+      </a>
+      
+      <a href="/2026-11-20/"
+         class="">
+        2026-11-20
+      </a>
+      
+      <a href="/2026-11-19/"
+         class="">
+        2026-11-19
+      </a>
+      
+      <a href="/2026-11-18/"
+         class="">
+        2026-11-18
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+
+
+<a class="back-link" href="/story/cluster-0/">← Burnham unveils 10-year &#39;Hope for Britain&#39; plan with Lords abolition and Palace seeking assurances</a>
+
+<div class="article-outlet lean-left">
+  <span class="outlet-name">The Guardian</span>
+  <span class="lean-badge lean-left">left</span>
+</div>
+
+<h1 class="article-headline">Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>Illustration: Anaïs Mims/Guardian DesignView image in fullscreen Illustration: Anaïs Mims/Guardian DesignDoes Andy Burnham’s 10-year plan live up to the hype? Our panel respondsAstrid Barltrop, John McDonnell, Christopher Hayes, Penny East, Henry Hill and Anand MenonThe prime minister’s long-awaited vision statement is ambitious, but the devil is in the detail. Our writers ask how much is actually achievableI feel hopeful about Burnham’s plans for young people, but we need moreAstrid BarltropWinner of the Guardian’s 2026 Emerging Voices award (16-18 category)“Young people are at the heart of Hope for Britain.” This is the promise Andy Burnham has made in his published 10-year plan to reset Britain after “40 years of neoliberalism”. We are often referred to as a betrayed generation, for whom the social contract has been broken. So how do Burnham’s proposals measure up to the task of restoring my generation’s faith in politics?To begin with, it’s great news for young people that Burnham will be introducing free bus travel for 16- and 17-year-olds. Where I live, near Oxford, a young person’s one-day bus pass jumped from £3.50 to £5.20 overnight in the summer holidays. And a weekly bus pass, which many friends used for getting to and from school, was hiked from £14.50 to £20. Subsidised or free public transport is also crucial for tackling the Neet crisis, as it removes a barrier for young people going to work or school.It is also welcome that Labour will be ensuring access to libraries and green spaces for all young people, after austerity gutted many of these from the most deprived areas. I was lucky enough to have access to a well-maintained public library throughout my education, which, during exam periods, was packed with GCSE and A-level students busily revising. All young people deserve access to these kinds of third spaces.Extending the franchise for UK elections to 16- and 17-year-olds is also a welcome move, and one I know has potential to further tip the boat in favour of more intergenerational justice. But if we want young people to actually show up at polling stations, they need to know why it’s important to vote. We need more standardised teaching around citizenship and politics.It’s positive that the government will be bringing in new screen-use guidance for parents and teachers, but I wonder if the responsibility here is misplaced. Why not further rein in tech giants themselves, which have designed addictive products that fail to adequately protect us from online harms, including violent misogyny and the proliferation of the manosphere?The plan leaves me wondering if, on the climate crisis, it could go further. But as an 18-year-old, I’ll admit it: I felt hopeful when I read it. “Young people” are mentioned 80 times in the document. There can be no excuse for overlooking us any more.The plan will fail if we don’t tackle the UK’s gross inequalitiesJohn McDonnellLabour MP and shadow chancellor from 2015 to 2020Good news: the headlines of the agenda set by Andy Burnham’s 10-year plan reflect much of what the Labour left has been campaigning for over the past two decades.Council housebuilding and buy-backs, public ownership of water, fare cuts on rail and buses to build on public ownership of rail, and the creation of a national care service to complete, at last, the NHS vision of Aneurin Bevan.It’s a welcome start, but if the aim is to, as the plan states, “put power back into people’s hands”, then it falls to the progressive left to drive its aspirations into the concrete reality of delivery.The grotesque levels of inequality in our society, with more than 13 million people living in poverty, means that empowerment will only be achieved with a redistribution of ownership and wealth on a scale beyond the plan.The plan does make a welcome start with securing basic essentials – a home, a job, a decent wage, an effective social-security safety net and quality public services. But the government will fail to deliver its housing programme if it relies upon the private sector. That’s why the urgent resourcing of financially struggling local councils is critical to recruit the professional staff to project-manage the mass building and purchase programme. Housing cost pressures could also be relieved for renters by rent controls and for leaseholders by capping service charges and enacting the right to manage.Having public ownership of water back on the agenda is a breakthrough, but regulation has consistently failed and the customers of companies such as Thames Water shouldn’t have to wait any longer before they regain ownership of this natural resource. Social care has been devastated by profiteering and exploitation of its workforce. Ridding the sector of private equity, funding public provision and paying fair wages are the solutions.A final warning: the harsh reality is the plan will fail from the outset if Alan Milburn’s benefit cuts or the pay restraint proposed by the chancellor are imposed. When Burnham left Downing Street this morning he will have gone past picket lines of civil servants whose wages have been frozen for 15 years. These are the very workers who will build this decade of renewal. Pay them fairly.Shiny press releases aside, the detail must stand up to scrutinyChristopher HayesChief economist at Common WealthIt’s good to have a plan. It should guard policymakers from short-termism by giving them a point of orientation amid the noise of the news cycle. And ideally it should guard them against political feebleness by letting them respond to pushback with substantive arguments rather than empty soundbites. Accordingly, it should also, over time, allow you to clarify which vested interests are preventing you from delivering on your lofty rhetoric. This should mean fewer excuses.While today’s speech and press releases have led with shiny headline policies such as fare caps and slogans about public control, the real significance lies in the Hope for Britain document’s structural analysis, which should determine how feasible, transformative and tenable the policies will be.The housing section hints at this kind of understanding – identifying the housing benefit bill as the fiscal cost of inaction, and “shift[ing] investment from benefits to bricks”. The water section, meanwhile, reflects something of a have-your-cake-and-eat-it indecisiveness.The energy section, for example, shows a decent understanding of the problem: asset-sweating monopolies, regressive tariffs, broken wholesale pricing and balancing – or, more thematically, privatisation, fragmentation and miscoordination. As a statement of direction of travel, this plan is promising, notwithstanding the devil in the detail, still yet to come.The centrepiece of the larger project is Great British Grid, which brings us back to the same problem the prime minister will soon frequently be bumping against: if he doesn’t exempt public corporations from the fiscal rules, then his purported rolling back of neoliberalism is hype, and his announcements about water, GB Grid and the rolling-stock companies will be toothless. Investors love the European public companies EDF and KfW, and happily lend cheaply against their commercial cashflows. Never mind being in hock – this is one area where the interest of taxpayers and bond markets overlap.But instead of establishing a public housing development corporation, the welcome £20bn extra to fund council housebuilding is coming out of carbon capture spend (largely subsidies to private operators, for what it’s worth). This suggests little willingness to break with the peculiarly British approach to public finances that pushed us on to the 40-year path that Burnham decries.Gender equality must be at the heart of Burnham’s plansPenny EastChief executive of the Fawcett SocietyThe ambition to restore hope and give people greater control over their lives will resonate with women in Britain. For too many, financial independence and equality remain out of reach.Over the next decade, our economy will become unrecognisable. With enormous changes in the labour market coinciding with an alarming increase in misogyny in schools and online, the government’s 10-year plan is fundamental to ensuring women’s rights are not rolled back.If AI is to underpin our future economy, we need far greater efforts to put women at the heart of its development and regulation. The plan rightly recognises the risk of geographical inequality in the AI economy, but we must also address the consequences of male-dominated industries and tech-bro culture being allowed to shape our future. We need equal access to training and opportunities in AI, and greater regulation of how it is used in workplaces; untested tools must not be allowed to entrench the inequalities we have fought so hard to reduce.It is encouraging to see the government reiterate its commitment to closing the gender pay gap. Fundamental to achieving this is significant reform of our parental leave system. The parental allowance for self-employed fathers is hugely welcome, but we must go further. Extending paid paternity leave for all fathers and increasing statutory maternity pay would ease financial pressures on struggling families and enable women to participate in the labour market on a more equal footing.We welcome the ambition to give power back to local communities. We must, however, guard against postcode lotteries. A council’s decision to close a nursery, reduce Send provision or cut funding for domestic abuse services has a huge impact on the security and safety of women in that area. Greater local control must be accompanied by national consistency in the quality and availability of these services.The challenge now is to ensure that the government’s ambition for economic growth is matched by its ambition for gender equality. Women must have an equal stake in the future of this country and an equal say in shaping it.Burnham’s promise of devolution is at odds with everything else in his planHenry HillPolitical editor of the CriticIt was clear in the weeks preceding the publication of Hope for Britain that Andy Burnham did not have a 10-year plan when he took office this summer. What becomes clear after reading it is that he does not have one now.The few proposals in it that are substantial and obviously achievable, such as the apparently imminent abolition of the House of Lords, are woefully misconceived. For the most part, however, the document is specific only where it is trivial.Indeed, the whole thing clearly illustrates one of the great tensions in Burnham’s political project: his clear but contradictory enthusiasm both for devolving power away from Westminster and, as prime minister, for getting to make lots of small announcements about things such as high streets and bus fares.You can see why it suits him not to examine this contradiction. Westminster politicians of all stripes love the small announcement (remember all that stuff about “treats” a little while ago?) because a) it helps them manage the news cycle, and b) they so rarely have anything good to say on the big stuff.Burnham wants to ensure that “every corner of England is covered by a devolution deal” by 2028. But the great utility of devolution to any policymaker is that it is pure process, with responsibility for delivering actual outcomes shifted to other people. How could Burnham possibly be expected to give a detailed account of policies he intends other people to make?A pedant may wonder how, in that case, Hope for Britain can promise “a world-class industrial cluster in every region”. Setting aside the question of whether that is even possible, what if the decisions of devolved leaders don’t produce one? How can Westminster possibly promise “pride in every postcode” in a country with “devolution by default”?It couldn’t. Even if you really believe in it, full-fat devolution is a Darwinian process: some places succeed, some fail, ideally people can move to the places that succeed.The moment you commit to trying to balance outcomes “in every postcode”, you commit to serious Westminster funding – and if the chancellor is picking up the tab for poor local decision-making, it isn’t long before the Treasury has a persuasive case for more central control.On the UK’s relationship with the EU, there is more confusion than hopeAnand MenonIncoming director of the Centre for European Reform“A clear direction.” That’s what Andy Burnham has promised us. Yet in one area at least, Hope for Britain provides nothing of the kind. Indeed, in its own words, when it comes to the relationship with the EU, the government “is clear on the direction of travel, but we are open to the end destination”.So much for clarity. We’re stuck with the same old choices – the status quo (and attendant economic cost), a customs union (which does not really help with that cost), the single market (and rule-taking across the board) or membership.This matters for several reasons. First, because the prime minister himself seemed keen, only a couple of months ago, to talk up the prospect of a fundamental change in UK-EU relations. Subsequently, he seems to have had something of a rethink. There’s more than a hint of the prime ministerial shopping trolley about the rather abrupt shift in tone that we have witnessed.None of which is great for businesses thinking about their medium-term plans. Should they assume the UK will be in the single market or out of it? Do they anticipate greater barriers to trade with the EU or fewer?These choices are pretty foundational. How can reindustrialisation work if our industries are continually going to risk being collateral damage in the EU’s attempts to combat unfair Chinese trade practices? If, as seems likely, Brussels intends to continue down its current more protectionist path, there will be real implications for our economy.Equally, if we are serious about encouraging technological investment in the UK, our strategy for doing so will hinge on our ability to craft the rules best suited to achieving this. But if membership of the single market or of the EU itself is on the agenda, why should we waste time doing this if we know that, ultimately, we’ll have to adopt the EU rulebook?Wittingly or unwittingly, Burnham kicked off a national debate about Brexit at the Labour party conference in September. Trying to pretend he did not is, I suspect, not going to work.Explore more on these topicsPoliticsAndy Burnham’s 10-year planLabourAndy BurnhamDevolutioncommentShareReuse this content</p>
+  
+</div>
+
+<a class="read-full" href="https://www.theguardian.com/commentisfree/2026/dec/17/andy-burnham-10-year-plan-hype-panel" target="_blank" rel="noopener">
+  Read full article at The Guardian →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/story/cluster-0/">Burnham unveils 10-year &#39;Hope for Britain&#39; plan with Lords abolition and Palace seeking assurances</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
