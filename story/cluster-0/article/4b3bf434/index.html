@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What we know so far about US attack on Cuba — BBC News — Newshash</title>
+  
+<meta name="description" content="Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.">
+<link rel="canonical" href="https://newshash.com/story/cluster-0/article/4b3bf434/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Newshash">
+<meta property="og:title" content="What we know so far about US attack on Cuba">
+<meta property="og:description" content="Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.">
+<meta property="og:url" content="https://newshash.com/story/cluster-0/article/4b3bf434/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="What we know so far about US attack on Cuba">
+<meta name="twitter:description" content="Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.">
+
+  
+  <!-- Apply stored theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Light mode (default) ── */
+    :root {
+      --bg:        #f3f4f6;
+      --surface:   #ffffff;
+      --border:    #e5e7eb;
+      --text:      #111827;
+      --muted:     #6b7280;
+
+      --summary-bg:     #eff6ff;
+      --summary-border: #bfdbfe;
+      --summary-text:   #1e3a5f;
+      --summary-label:  #1d4ed8;
+
+      --banner-bg:     #fef3c7;
+      --banner-border: #fde68a;
+      --banner-text:   #92400e;
+
+      --left:        #1d4ed8;
+      --centre-left: #4d44e3;
+      --centre:      #7c3aed;
+      --centre-right:#9b2b85;
+      --right:       #b91c1c;
+    }
+
+    /* ── Dark mode: system preference ── */
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg:        #111827;
+        --surface:   #1f2937;
+        --border:    #374151;
+        --text:      #f9fafb;
+        --muted:     #9ca3af;
+
+        --summary-bg:     #1e3a5f;
+        --summary-border: #1d4ed8;
+        --summary-text:   #bfdbfe;
+        --summary-label:  #60a5fa;
+
+        --banner-bg:     #451a03;
+        --banner-border: #78350f;
+        --banner-text:   #fcd34d;
+
+        --centre: #a855f7;
+      }
+    }
+
+    /* ── Dark mode: user override ── */
+    :root[data-theme="dark"] {
+      --bg:        #111827;
+      --surface:   #1f2937;
+      --border:    #374151;
+      --text:      #f9fafb;
+      --muted:     #9ca3af;
+
+      --summary-bg:     #1e3a5f;
+      --summary-border: #1d4ed8;
+      --summary-text:   #bfdbfe;
+      --summary-label:  #60a5fa;
+
+      --banner-bg:     #451a03;
+      --banner-border: #78350f;
+      --banner-text:   #fcd34d;
+
+      --centre: #a855f7;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header stays dark in both modes */
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header .brand a { color: #fff; }
+    header .tagline {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+    header .archive-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow: hidden;
+    }
+    header .archive-nav span {
+      font-size: 0.75rem;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+    header .archive-nav a {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding: 0.2em 0.5em;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    header .archive-nav a:hover { background: #374151; text-decoration: none; color: #fff; }
+    header .archive-nav a.active { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow {
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+      flex-shrink: 0;
+    }
+    header .archive-nav .archive-arrow:hover:not(:disabled) { background: #374151; color: #fff; }
+    header .archive-nav .archive-arrow:disabled { opacity: 0.3; cursor: default; }
+    @media (max-width: 640px) {
+      header { padding: 0.75rem 1rem; gap: 0.75rem; }
+      header .archive-nav span { display: none; }
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      margin-left: auto;
+      background: none;
+      border: 1px solid #374151;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.25em 0.65em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-toggle:hover { background: #374151; color: #fff; }
+
+    .archive-banner {
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--banner-text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-banner a { color: var(--banner-text); font-weight: 600; text-decoration: underline; }
+
+    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+    /* lean colours */
+    .lean-left        { --lean-color: var(--left); }
+    .lean-centre-left { --lean-color: var(--centre-left); }
+    .lean-centre      { --lean-color: var(--centre); }
+    .lean-centre-right{ --lean-color: var(--centre-right); }
+    .lean-right       { --lean-color: var(--right); }
+
+    .lean-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.15em 0.5em;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--lean-color) 12%, transparent);
+      color: var(--lean-color);
+      border: 1px solid color-mix(in srgb, var(--lean-color) 30%, transparent);
+    }
+
+    .lean-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lean-color);
+    }
+  </style>
+  
+<style>
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); text-decoration: none; }
+
+  .article-outlet {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .outlet-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
+  .article-headline {
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-card {
+    background: var(--summary-bg);
+    border: 1px solid var(--summary-border);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .summary-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--summary-label);
+    margin-bottom: 0.5rem;
+  }
+  .summary-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--summary-text);
+  }
+  .no-summary {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .read-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.65em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: opacity 0.1s;
+  }
+  .read-full:hover { opacity: 0.8; text-decoration: none; }
+
+  .story-context {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .story-context a { color: var(--muted); text-decoration: underline; }
+  .story-context a:hover { color: var(--text); }
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="brand"><a href="/">Newshash</a></div>
+    
+    <div class="tagline">2026-12-29</div>
+    
+    
+    <nav class="archive-nav">
+      <span>Archive:</span>
+      <button class="archive-arrow" id="archivePrev">&#8249;</button>
+      
+      <a href="/"
+         class="active">
+        2026-12-29
+      </a>
+      
+      <a href="/2026-12-28/"
+         class="">
+        2026-12-28
+      </a>
+      
+      <a href="/2026-12-27/"
+         class="">
+        2026-12-27
+      </a>
+      
+      <a href="/2026-12-26/"
+         class="">
+        2026-12-26
+      </a>
+      
+      <a href="/2026-12-25/"
+         class="">
+        2026-12-25
+      </a>
+      
+      <a href="/2026-12-24/"
+         class="">
+        2026-12-24
+      </a>
+      
+      <a href="/2026-12-23/"
+         class="">
+        2026-12-23
+      </a>
+      
+      <a href="/2026-12-22/"
+         class="">
+        2026-12-22
+      </a>
+      
+      <a href="/2026-12-21/"
+         class="">
+        2026-12-21
+      </a>
+      
+      <a href="/2026-12-20/"
+         class="">
+        2026-12-20
+      </a>
+      
+      <a href="/2026-12-19/"
+         class="">
+        2026-12-19
+      </a>
+      
+      <a href="/2026-12-18/"
+         class="">
+        2026-12-18
+      </a>
+      
+      <a href="/2026-12-17/"
+         class="">
+        2026-12-17
+      </a>
+      
+      <a href="/2026-12-16/"
+         class="">
+        2026-12-16
+      </a>
+      
+      <a href="/2026-12-15/"
+         class="">
+        2026-12-15
+      </a>
+      
+      <a href="/2026-12-14/"
+         class="">
+        2026-12-14
+      </a>
+      
+      <a href="/2026-12-13/"
+         class="">
+        2026-12-13
+      </a>
+      
+      <a href="/2026-12-12/"
+         class="">
+        2026-12-12
+      </a>
+      
+      <a href="/2026-12-11/"
+         class="">
+        2026-12-11
+      </a>
+      
+      <a href="/2026-12-10/"
+         class="">
+        2026-12-10
+      </a>
+      
+      <a href="/2026-12-09/"
+         class="">
+        2026-12-09
+      </a>
+      
+      <a href="/2026-12-08/"
+         class="">
+        2026-12-08
+      </a>
+      
+      <a href="/2026-12-07/"
+         class="">
+        2026-12-07
+      </a>
+      
+      <a href="/2026-12-06/"
+         class="">
+        2026-12-06
+      </a>
+      
+      <a href="/2026-12-05/"
+         class="">
+        2026-12-05
+      </a>
+      
+      <a href="/2026-12-04/"
+         class="">
+        2026-12-04
+      </a>
+      
+      <a href="/2026-12-03/"
+         class="">
+        2026-12-03
+      </a>
+      
+      <a href="/2026-12-02/"
+         class="">
+        2026-12-02
+      </a>
+      
+      <a href="/2026-12-01/"
+         class="">
+        2026-12-01
+      </a>
+      
+      <a href="/2026-11-30/"
+         class="">
+        2026-11-30
+      </a>
+      
+      <a href="/2026-11-29/"
+         class="">
+        2026-11-29
+      </a>
+      
+      <button class="archive-arrow" id="archiveNext">&#8250;</button>
+    </nav>
+    
+    <button class="theme-toggle" id="theme-toggle" onclick="cycleTheme()">Auto</button>
+  </header>
+  <main>
+    
+
+
+
+<a class="back-link" href="/story/cluster-0/">← US Conducts Airstrikes on Cuban Military Site in Havana</a>
+
+<div class="article-outlet lean-centre-left">
+  <span class="outlet-name">BBC News</span>
+  <span class="lean-badge lean-centre-left">centre-left</span>
+</div>
+
+<h1 class="article-headline">What we know so far about US attack on Cuba</h1>
+
+<div class="summary-card">
+  
+  <div class="label">Article text</div>
+  <p>Why has the US struck Cuba and what do we know so far?
+- Published
+President Donald Trump said the US carried out a &#34;precision strike&#34; on Cuba on Monday, destroying a military facility and naval shipyard in the capital Havana.
+He accused Cuba of building and testing weapons which could threaten the US at the site, and said the US was &#34;locked and loaded&#34; to respond should Cuba retaliate.
+Cuba&#39;s President Miguel Díaz-Canel said one person had been injured in the &#34;limited but completely unjustified&#34; strike. He said Havana would &#34;do everything possible to avoid a military escalation&#34;, and later accused the US of wanting to &#34;exterminate&#34; the Cuban people.
+Trump has repeatedly suggested the possibility of military action to topple the Communist government of the island nation, which his administration portrays as a national security threat.
+When and where did the US strike?
+Trump said the US hit the facility in the Port of Havana on the northwestern coast of Cuba, which lies some 90 miles (145km) from Florida in the Caribbean, to destroy its &#34;offensive drone and missile program&#34;.
+US officials cited by the BBC&#39;s US media partner CBS News said the operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.
+Trump told Fox News that US fighter jets had dropped 32 bombs, claiming they had all hit their intended targets and that Cuban forces had made no attempt to shoot down the aircraft.
+Defence Secretary Pete Hegseth said the operation was led by the US military&#39;s Southern Command and carried out by F-35 fighter jets, destroying air and sea attack drones being &#34;covertly&#34; tested and developed at the site.
+Both Trump and Hegseth shared images appearing to show drones in storage facilities as they announced the attack, but provided no details about the photographs nor when they had been taken.
+The extent of the damage was unclear. Cuban President Díaz-Canel said in a statement on X that the site&#39;s infrastructure had been damaged and a small fire had been extinguished.
+What has Trump said about attacking Cuba?
+Trump announced the US attack on Cuba in a Truth Social post on Monday morning, describing it as a complete success and adding that all of the targeted &#34;offensive weapons, of which there were many, have been eliminated and destroyed&#34;.
+Speaking during a press conference later, Trump accused Cuba of &#34;covertly building, developing and testing a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems&#34;.
+He described &#34;unbelievably sophisticated&#34; systems including torpedoes that could threaten the US and its interests.
+US officials have shared images of what they say are the now-destroyed weapons, but the BBC has not independently verified his claim.
+Trump accused the Cuban government of &#34;subjecting its people to decades of misery and suffering&#34; and turning the country &#34;into a prison camp&#34;.
+When asked what his strategic objective was in Cuba, Trump said: &#34;We want to see ideally a free Cuba.&#34;
+But he warned that if Cuba were to retaliate, the country would be met &#34;with a force they have never seen&#34;.
+Secretary of State Marco Rubio would be speaking with Cuba&#39;s leaders to discuss the way forward, he added.
+&#34;If they don&#39;t come up with the right answers, we&#39;re not finished,&#34; Trump warned. &#34;We&#39;ll do this very methodically as we did with Venezuela,&#34; adding &#34;we may go all the way&#34;.
+How has Cuba reacted?
+President Díaz-Canel wrote on X that the &#34;pretext used by the US government is utterly slanderous and false&#34;, denying that Havana had acquired or developed any weapons to target the US.
+He said Cuba had warned the US it would &#34;respond forcefully to any aggression in legitimate self-defence&#34;, but would &#34;do everything possible to prevent a military escalation&#34;.
+In a later address on state television, Díaz-Canel accused the US of wanting to &#34;exterminate&#34; the Cuban people and engaging in an &#34;illegal and cowardly attack&#34;.
+&#34;Once again, the United States government has relied on lies, claiming that Cuba is a threat when we never have been and never will be,&#34; he said.
+Cuban Foreign Affairs Minister Bruno Rodríguez announced &#34;the severance of diplomatic relations&#34; with the US and called on &#34;Cubans living abroad, particularly those in the United States, to mobilise in defence of peace and the nation&#34;.
+Within hours of the air strike on the naval shipyard, government supporters and members of the Cuban military held a march past the US embassy in Havana to denounce the attack.
+After breaking off diplomatic ties with the US in the wake of the strike, Díaz-Canel told the rally that maintaining relations would be &#34;intolerable&#34;, adding: &#34;Nobody here surrenders, damn it!&#34;
+What was the reaction in the US?
+Democrats argued that the Trump administration had not provided adequate justification for the US military strikes in Cuba and vowed to rein in the president with a war powers measure to block further action.
+Democrats who were briefed by the Trump administration after the attack expressed dissatisfaction with the information they were given, arguing they did not hear sufficient evidence of a Cuban threat.
+&#34;In a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests,&#34; said Democratic Senate Minority Leader Chuck Schumer in a post on X.
+Democratic Representative Hakeem Jeffries, who is poised to lead the House in January when Democrats come into power, said Democrats would introduce a war powers resolution next week that would &#34;prohibit military hostilities against Cuba&#34;.
+Republican Senator Mike Lee, a Trump ally, raised questions about congressional notification of the strikes. &#34;Looking forward to being briefed soon on why these air strikes were necessary, how long they&#39;re likely to continue, and why no AUMF or declaration of war was sought from Congress,&#34; he posted on X, referring to an Authorisation for Use of Military Force.
+Several Republicans praised the operation. Florida lawmakers Maria Elvira Salazar and Carlos Gimenez said Cuban Americans in Miami were celebrating what they hoped could bring political change to the island.
+How have other countries responded?
+The UK Foreign Office said it was concerned about developments in Cuba, noting in its statement that it had not been involved in the operation.
+It said it was &#34;vital to uphold international law&#34; and added that it was engaging with the US and regional partners as it remained &#34;focused on avoiding further escalation in the region&#34;.
+French President Emmanuel Macron said the strike &#34;was carried out in violation of international law&#34;.
+The German government, meanwhile, said it had not received &#34;sufficient information to suggest that a military intervention would be consistent with international law&#34;.
+Iran&#39;s Foreign Ministry spokesman Esmail Baghaei said Tehran strongly condemned the strike and said it showed the US was not committed to &#34;any of the principles and norms of the UN Charter and international law,&#34; according to Iran&#39;s state news agency IRNA.
+An aide to Russian President Vladimir Putin called the attack &#34;unprovoked aggression&#34;, while China&#39;s foreign ministry condemned it as threatening &#34;peace and security in Latin America, the Caribbean and beyond&#34;.
+Correction - 28 December - this story was updated after an earlier editing error to make clear that the UK says it had no involvement in the US operation.
+Get in touch
+Have you been affected by the strike? Do you or your family live in Cuba? Get in touch if it is safe to do so.
+Related topics
+- Published4 hours ago
+ 
+- Published3 hours ago
+ 
+- Published3 hours ago</p>
+  
+</div>
+
+<a class="read-full" href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+  Read full article at BBC News →
+</a>
+
+<div class="story-context">
+  Part of: <a href="/story/cluster-0/">US Conducts Airstrikes on Cuban Military Site in Havana</a>
+</div>
+
+  </main>
+  <script>
+    var labels = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    var btn = document.getElementById('theme-toggle');
+
+    function currentTheme() {
+      return localStorage.getItem('theme') || 'auto';
+    }
+
+    function applyTheme(t) {
+      if (t === 'auto') {
+        localStorage.removeItem('theme');
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        localStorage.setItem('theme', t);
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      btn.textContent = labels[t];
+    }
+
+    function cycleTheme() {
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      applyTheme(next);
+    }
+
+    // Set button label on load
+    btn.textContent = labels[currentTheme()];
+
+    // Archive nav sliding window
+    (function () {
+      var links = Array.from(document.querySelectorAll('.archive-nav a'));
+      var prev = document.getElementById('archivePrev');
+      var next = document.getElementById('archiveNext');
+      if (!prev) return;
+
+      var activeIdx = links.findIndex(function (a) { return a.classList.contains('active'); });
+      if (activeIdx < 0) activeIdx = 0;
+      var start = 0;
+
+      function page() { return window.innerWidth < 640 ? 3 : 7; }
+
+      function clampStart(s, p) {
+        return Math.min(Math.max(0, s), Math.max(0, links.length - p));
+      }
+
+      function render() {
+        var p = page();
+        start = clampStart(start, p);
+        links.forEach(function (a, i) { a.hidden = i < start || i >= start + p; });
+        prev.hidden = links.length <= p;
+        next.hidden = links.length <= p;
+        prev.disabled = start === 0;
+        next.disabled = start + p >= links.length;
+      }
+
+      // Centre window on active date initially
+      start = clampStart(activeIdx - Math.floor(page() / 2), page());
+
+      prev.addEventListener('click', function () { start = Math.max(0, start - 1); render(); });
+      next.addEventListener('click', function () { start = Math.min(links.length - page(), start + 1); render(); });
+
+      var resizeTimer;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(render, 100);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
